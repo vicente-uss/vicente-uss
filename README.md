@@ -18,17 +18,13 @@ Answers questions from 16 validated documents, cites its sources and refers risk
 Offline-first Android app for athletes and coaches, with 616 automated tests.<br>
 `React Native` `Expo` `SQLite` `Supabase`
 
-**Account provisioning modules** · *Professional experience*<br>
-REST services that create Microsoft Entra ID users and cPanel mailboxes.<br>
-`Java` `Spring Boot` `Microsoft Graph`
-
 ## How I work
 
 I use AI coding agents (Claude Code, Codex) and check their output with automated tests, code review and documented decisions.
 
 Some repositories are private.
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/) · vicenteignolivares@gmail.com
+**Contact:** [Portfolio](https://vicente-uss.github.io/) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/) · vicenteignolivares@gmail.com
 
 ---
 
@@ -52,14 +48,10 @@ Responde preguntas a partir de 16 documentos validados, cita sus fuentes y deriv
 App Android para atletas y entrenadores que funciona sin conexión, con 616 pruebas automatizadas.<br>
 `React Native` `Expo` `SQLite` `Supabase`
 
-**Módulos de creación de cuentas** · *Experiencia laboral*<br>
-Servicios REST que crean usuarios de Microsoft Entra ID y buzones de cPanel.<br>
-`Java` `Spring Boot` `Microsoft Graph`
-
 ## Cómo trabajo
 
 Uso agentes de IA para programar (Claude Code, Codex) y reviso lo que producen con pruebas automatizadas, revisión de código y decisiones documentadas.
 
 Algunos repositorios son privados.
 
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/) · vicenteignolivares@gmail.com
+**Contacto:** [Portafolio](https://vicente-uss.github.io/) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/) · vicenteignolivares@gmail.com
