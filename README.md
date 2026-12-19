@@ -2,7 +2,7 @@
 
 **Español** · [English](#hi-im-vicente-galleguillos)
 
-Estudio Ingeniería Civil Informática en la Universidad San Sebastián, en Santiago de Chile, con egreso en 2027. Programo con Claude Code y Codex, y hago integraciones con APIs y asistentes con IA.
+Estudio Ingeniería Civil Informática en la Universidad San Sebastián, en Santiago de Chile, con egreso en 2027. Sé cómo lograr que la IA haga exactamente lo que se busca. Defino el problema, la guío y compruebo el resultado.
 
 **[Ver mi portafolio](https://vicente-uss.github.io/)**, con videos, capturas y demos que puedes probar.
 
@@ -10,7 +10,7 @@ Estudio Ingeniería Civil Informática en la Universidad San Sebastián, en Sant
 
 ### AforoFit, un sistema para administrar el gimnasio de mi universidad
 
-Ganó el premio al Mejor Proyecto Integrador de Ingeniería de Software USS 2026. Lo hicimos en 3 semanas y lideré el equipo de cinco.
+Ganó el premio al Mejor Proyecto Integrador de Ingeniería de Software USS 2026. Lo hicimos en 3 semanas y lideré un equipo de cinco.
 
 Pasas la credencial y sabe si entras, sales o esperas. El aforo se ve en vivo en la TV y en el celular. También tiene rutinas, préstamos, reservas y reportes. Terminamos los 27 requisitos prioritarios y tiene 537 pruebas automáticas.
 
@@ -44,9 +44,9 @@ Java y Spring Boot.
 
 Herramienta para revisar el código antes de subirlo: gratis, en tu propio computador y con errores fáciles de leer. Todavía la estoy diseñando.
 
-## Cómo programo
+## Cómo trabajo
 
-Yo defino qué se construye y reviso el resultado con pruebas automáticas, revisión de código y decisiones documentadas. Algunos repositorios son privados.
+Primero entiendo qué se necesita y lo dejo por escrito. Después guío a la IA, con herramientas como Claude Code y Codex, y reviso lo que entrega con pruebas automáticas. Algunos repositorios son privados.
 
 **Contacto:** [vicenteignolivares@gmail.com](mailto:vicenteignolivares@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/)
 
@@ -56,7 +56,7 @@ Yo defino qué se construye y reviso el resultado con pruebas automáticas, revi
 
 [Español](#hola-soy-vicente-galleguillos) · **English**
 
-I study computer engineering at Universidad San Sebastián in Santiago, Chile, graduating in 2027. I build with Claude Code and Codex, and I work on API integrations and AI assistants.
+I study computer engineering at Universidad San Sebastián in Santiago, Chile, graduating in 2027. I know how to get AI to do exactly what's needed. I define the problem, guide it and check the result.
 
 **[See my portfolio](https://vicente-uss.github.io/)**, with videos, screenshots and demos you can try.
 
@@ -64,7 +64,7 @@ I study computer engineering at Universidad San Sebastián in Santiago, Chile, g
 
 ### AforoFit, a system to run my university's gym
 
-It won Best Integrative Project in Software Engineering, USS 2026. We built it in 3 weeks and I led the team of five.
+It won Best Integrative Project in Software Engineering, USS 2026. We built it in 3 weeks and I led a team of five.
 
 You tap your card and it knows if you're going in, leaving or waiting. Occupancy shows live on the TV and on your phone. It also handles workouts, equipment loans, bookings and reports. We finished all 27 priority requirements and it has 537 automated tests.
 
@@ -100,6 +100,6 @@ A tool that checks your code before you push: free, on your own computer, with e
 
 ## How I work
 
-I decide what gets built and review the result with automated tests, code review and documented decisions. Some repositories are private.
+First I work out what's needed and write it down. Then I guide the AI, with tools like Claude Code and Codex, and review what it delivers with automated tests. Some repositories are private.
 
 **Contact:** [vicenteignolivares@gmail.com](mailto:vicenteignolivares@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/)
