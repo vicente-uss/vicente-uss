@@ -34,9 +34,9 @@ Prototipo para transporte de empresa. El pasajero pasa su tarjeta y operaciones 
 
 Next.js, TypeScript, Supabase y Playwright.
 
-### Una solicitud, tres cuentas
+### Automatización de creación y reset de cuentas corporativas
 
-Automatización para crear cuentas y cambiar claves en Google Workspace, cPanel y Microsoft con una sola solicitud. Trabajo en ella como desarrollador. En el portafolio hay un boceto con datos inventados.
+Crea cuentas y cambia claves en Google Workspace, cPanel y Microsoft con una sola solicitud. Trabajo en ella como desarrollador. En el portafolio hay un boceto con datos inventados.
 
 Java y Spring Boot.
 
@@ -88,9 +88,9 @@ A prototype for corporate transport. Passengers tap their card and operations se
 
 Next.js, TypeScript, Supabase and Playwright.
 
-### One request, three accounts
+### Automated creation and reset of corporate accounts
 
-Automation to create accounts and change passwords across Google Workspace, cPanel and Microsoft with a single request. I work on it as a developer. The portfolio has a sketch with made-up data.
+It creates accounts and changes passwords across Google Workspace, cPanel and Microsoft with a single request. I work on it as a developer. The portfolio has a sketch with made-up data.
 
 Java and Spring Boot.
 
