@@ -12,13 +12,15 @@ Estudio Ingeniería Civil Informática en la Universidad San Sebastián, en Sant
 
 Ganó el premio al Mejor Proyecto Integrador de Ingeniería de Software USS 2026. Lo hicimos en 3 semanas y lideré un equipo de cinco.
 
-Pasas la credencial y sabe si entras, sales o esperas. El aforo se ve en vivo en la TV y en el celular. También tiene rutinas, préstamos, reservas y reportes. Terminamos los 27 requisitos prioritarios y tiene 537 pruebas automáticas.
+Pasas la credencial y sabe si entras, sales o esperas. El aforo se ve en vivo en la TV y en el celular. También tiene rutinas, préstamos, reservas y reportes. Levantamos 31 requisitos funcionales y 11 no funcionales, y terminamos los 27 prioritarios. Tiene 537 pruebas automáticas que corren con GitHub Actions.
+
+Mi rol: entrevisté al encargado para levantar los requerimientos, guié el diseño con diagramas, elegí la arquitectura y controlé el proyecto por ramas en GitHub.
 
 Next.js, TypeScript, PostgreSQL y Supabase.
 
 ### Asistente con IA para familias de acogida
 
-Primero revisa si el mensaje describe un riesgo. Si lo hay, muestra a quién llamar. Si no, busca en 16 documentos y cita de dónde salió la respuesta. Es un proyecto académico hecho con una compañera. [Ver el código](https://github.com/AngieSufle/asistente-rag-fae)
+Primero revisa si el mensaje describe un riesgo. Si lo hay, muestra a quién llamar. Si no, busca en un RAG hecho con 16 documentos, entre ellos leyes chilenas, y cita de dónde salió la respuesta. Es un proyecto académico: yo hice el backend (embeddings, RAG y pruebas) y mi compañera, el frontend. [Ver el código](https://github.com/AngieSufle/asistente-rag-fae)
 
 Python, FastAPI y Gemini.
 
@@ -42,11 +44,11 @@ Java y Spring Boot.
 
 ### AutoTest
 
-Herramienta para revisar el código antes de subirlo: gratis, en tu propio computador y con errores fáciles de leer. Todavía la estoy diseñando.
+Herramienta para revisar el código antes de subirlo: gratis, de código público, en tu propio computador y con errores fáciles de leer. Todavía la estoy diseñando.
 
 ## Cómo trabajo
 
-Primero entiendo qué se necesita y lo dejo por escrito. Después guío a la IA, con herramientas como Claude Code y Codex, y reviso lo que entrega con pruebas automáticas. Algunos repositorios son privados.
+Sigo un proceso: levantar requerimientos, diseñar, construir, validar y mantener. En cada etapa guío a la IA, con herramientas como Claude Code y Codex, y reviso lo que entrega. Algunos repositorios son privados.
 
 **Contacto:** [vicenteignolivares@gmail.com](mailto:vicenteignolivares@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/)
 
@@ -66,13 +68,15 @@ I study computer engineering at Universidad San Sebastián in Santiago, Chile, g
 
 It won Best Integrative Project in Software Engineering, USS 2026. We built it in 3 weeks and I led a team of five.
 
-You tap your card and it knows if you're going in, leaving or waiting. Occupancy shows live on the TV and on your phone. It also handles workouts, equipment loans, bookings and reports. We finished all 27 priority requirements and it has 537 automated tests.
+You tap your card and it knows if you're going in, leaving or waiting. Occupancy shows live on the TV and on your phone. It also handles workouts, equipment loans, bookings and reports. We defined 31 functional and 11 non-functional requirements, and finished the 27 top-priority ones. It has 537 automated tests that run on GitHub Actions.
+
+My role: I interviewed the gym manager to gather the requirements, guided the design with diagrams, chose the architecture and ran the project through GitHub branches.
 
 Next.js, TypeScript, PostgreSQL and Supabase.
 
 ### AI assistant for foster families
 
-First it checks whether the message describes a risk. If it does, it shows who to call. If not, it searches 16 documents and cites where the answer came from. It's an academic project built with a teammate. [See the code](https://github.com/AngieSufle/asistente-rag-fae)
+First it checks whether the message describes a risk. If it does, it shows who to call. If not, it searches a RAG built from 16 documents, including Chilean laws, and cites where the answer came from. It's an academic project: I built the backend (embeddings, RAG and testing) and my teammate built the frontend. [See the code](https://github.com/AngieSufle/asistente-rag-fae)
 
 Python, FastAPI and Gemini.
 
@@ -96,10 +100,10 @@ Java and Spring Boot.
 
 ### AutoTest
 
-A tool that checks your code before you push: free, on your own computer, with errors that are easy to read. I'm still designing it.
+A tool that checks your code before you push: free, with public code, on your own computer, with errors that are easy to read. I'm still designing it.
 
 ## How I work
 
-First I work out what's needed and write it down. Then I guide the AI, with tools like Claude Code and Codex, and review what it delivers with automated tests. Some repositories are private.
+I follow a process: gather requirements, design, build, validate and maintain. At each stage I guide the AI, with tools like Claude Code and Codex, and review what it delivers. Some repositories are private.
 
 **Contact:** [vicenteignolivares@gmail.com](mailto:vicenteignolivares@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/)
