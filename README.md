@@ -1,57 +1,105 @@
-# Hi, I'm Vicente Galleguillos
+# Hola, soy Vicente Galleguillos
 
-**English** · [Español](#hola-soy-vicente-galleguillos)
+**Español** · [English](#hi-im-vicente-galleguillos)
 
-Computer engineering student at Universidad San Sebastián (Chile), graduating in 2027. I build web and mobile products, from requirements to tested software.
+Estudio Ingeniería Civil Informática en la Universidad San Sebastián, en Santiago de Chile, con egreso en 2027. Programo con Claude Code y Codex, y hago integraciones con APIs y asistentes con IA.
 
-## Selected work
+**[Ver mi portafolio](https://vicente-uss.github.io/)**, con videos, capturas y demos que puedes probar.
 
-**AforoFit: gym access and capacity system** · *Best Integrative Project, Software Engineering, USS 2026*<br>
-Led a team of five. Card check-in, live occupancy, waitlist and workout routines. Business rules enforced in PostgreSQL with row-level security, 537 unit tests and CI.<br>
-`Next.js` `TypeScript` `Supabase`
+## Proyectos
 
-**[RAG assistant for foster families](https://github.com/AngieSufle/asistente-rag-fae)** · *Academic project, built with a teammate*<br>
-Answers questions from 16 validated documents, cites its sources and refers risky situations to help channels.<br>
-`Python` `FastAPI` `Gemini`
+### AforoFit, un sistema para administrar el gimnasio de mi universidad
 
-**Strength training app** · *In development*<br>
-Offline-first Android app for athletes and coaches, with 616 automated tests.<br>
-`React Native` `Expo` `SQLite` `Supabase`
+Ganó el premio al Mejor Proyecto Integrador de Ingeniería de Software USS 2026. Lo hicimos en 3 semanas y lideré el equipo de cinco.
 
-## How I work
+Pasas la credencial y sabe si entras, sales o esperas. El aforo se ve en vivo en la TV y en el celular. También tiene rutinas, préstamos, reservas y reportes. Terminamos los 27 requisitos prioritarios y tiene 537 pruebas automáticas.
 
-I use AI coding agents (Claude Code, Codex) and check their output with automated tests, code review and documented decisions.
+Next.js, TypeScript, PostgreSQL y Supabase.
 
-Some repositories are private.
+### Asistente con IA para familias de acogida
 
-**Contact:** [Portfolio](https://vicente-uss.github.io/) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/) · vicenteignolivares@gmail.com
+Primero revisa si el mensaje describe un riesgo. Si lo hay, muestra a quién llamar. Si no, busca en 16 documentos y cita de dónde salió la respuesta. Es un proyecto académico hecho con una compañera. [Ver el código](https://github.com/AngieSufle/asistente-rag-fae)
+
+Python, FastAPI y Gemini.
+
+### App de entrenamiento de fuerza
+
+App Android para atletas y entrenadores. Funciona sin conexión y tiene 616 pruebas automáticas. Está en desarrollo.
+
+React Native, Expo, SQLite y Supabase.
+
+### Registro de pasajeros con tarjeta NFC
+
+Prototipo para transporte de empresa. El pasajero pasa su tarjeta y operaciones ve quién subió. Si la van se queda sin señal, guarda los registros y los envía después.
+
+Next.js, TypeScript, Supabase y Playwright.
+
+### Una solicitud, tres cuentas
+
+Automatización para crear cuentas y cambiar claves en Google Workspace, cPanel y Microsoft con una sola solicitud. Trabajo en ella como desarrollador. En el portafolio hay un boceto con datos inventados.
+
+Java y Spring Boot.
+
+### AutoTest
+
+Herramienta para revisar el código antes de subirlo: gratis, en tu propio computador y con errores fáciles de leer. Todavía la estoy diseñando.
+
+## Cómo programo
+
+Yo defino qué se construye y reviso el resultado con pruebas automáticas, revisión de código y decisiones documentadas. Algunos repositorios son privados.
+
+**Contacto:** [vicenteignolivares@gmail.com](mailto:vicenteignolivares@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/)
 
 ---
 
-# Hola, soy Vicente Galleguillos
+# Hi, I'm Vicente Galleguillos
 
-[English](#hi-im-vicente-galleguillos) · **Español**
+[Español](#hola-soy-vicente-galleguillos) · **English**
 
-Estudiante de Ingeniería Civil Informática en la Universidad San Sebastián (Chile), con egreso en 2027. Creo productos web y móviles, desde los requisitos hasta el software probado.
+I study computer engineering at Universidad San Sebastián in Santiago, Chile, graduating in 2027. I build with Claude Code and Codex, and I work on API integrations and AI assistants.
 
-## Proyectos destacados
+**[See my portfolio](https://vicente-uss.github.io/)**, with videos, screenshots and demos you can try.
 
-**AforoFit: sistema de acceso y aforo para gimnasios** · *Mejor Proyecto Integrador de Ingeniería de Software, USS 2026*<br>
-Lideré un equipo de cinco personas. Ingreso con tarjeta, aforo en vivo, lista de espera y rutinas de entrenamiento. Reglas de negocio en PostgreSQL con seguridad a nivel de fila, 537 pruebas unitarias e integración continua.<br>
-`Next.js` `TypeScript` `Supabase`
+## Projects
 
-**[Asistente RAG para familias de acogida](https://github.com/AngieSufle/asistente-rag-fae)** · *Proyecto académico, hecho con una compañera*<br>
-Responde preguntas a partir de 16 documentos validados, cita sus fuentes y deriva las situaciones de riesgo a canales de ayuda.<br>
-`Python` `FastAPI` `Gemini`
+### AforoFit, a system to run my university's gym
 
-**App de entrenamiento de fuerza** · *En desarrollo*<br>
-App Android para atletas y entrenadores que funciona sin conexión, con 616 pruebas automatizadas.<br>
-`React Native` `Expo` `SQLite` `Supabase`
+It won Best Integrative Project in Software Engineering, USS 2026. We built it in 3 weeks and I led the team of five.
 
-## Cómo trabajo
+You tap your card and it knows if you're going in, leaving or waiting. Occupancy shows live on the TV and on your phone. It also handles workouts, equipment loans, bookings and reports. We finished all 27 priority requirements and it has 537 automated tests.
 
-Uso agentes de IA para programar (Claude Code, Codex) y reviso lo que producen con pruebas automatizadas, revisión de código y decisiones documentadas.
+Next.js, TypeScript, PostgreSQL and Supabase.
 
-Algunos repositorios son privados.
+### AI assistant for foster families
 
-**Contacto:** [Portafolio](https://vicente-uss.github.io/) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/) · vicenteignolivares@gmail.com
+First it checks whether the message describes a risk. If it does, it shows who to call. If not, it searches 16 documents and cites where the answer came from. It's an academic project built with a teammate. [See the code](https://github.com/AngieSufle/asistente-rag-fae)
+
+Python, FastAPI and Gemini.
+
+### Strength training app
+
+Android app for athletes and coaches. It works offline and has 616 automated tests. In development.
+
+React Native, Expo, SQLite and Supabase.
+
+### Passenger check-in with NFC cards
+
+A prototype for corporate transport. Passengers tap their card and operations sees who's on board. If the van loses signal, it saves the records and sends them later.
+
+Next.js, TypeScript, Supabase and Playwright.
+
+### One request, three accounts
+
+Automation to create accounts and change passwords across Google Workspace, cPanel and Microsoft with a single request. I work on it as a developer. The portfolio has a sketch with made-up data.
+
+Java and Spring Boot.
+
+### AutoTest
+
+A tool that checks your code before you push: free, on your own computer, with errors that are easy to read. I'm still designing it.
+
+## How I work
+
+I decide what gets built and review the result with automated tests, code review and documented decisions. Some repositories are private.
+
+**Contact:** [vicenteignolivares@gmail.com](mailto:vicenteignolivares@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-galleguillos-950876209/)
